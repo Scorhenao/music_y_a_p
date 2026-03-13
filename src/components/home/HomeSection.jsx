@@ -20,7 +20,7 @@ const homePosters = Array.from({ length: 4 }, () => "./peliculas.jpg");
 
 export const HomeSection = () => {
   return (
-    <SectionBackground>
+    <SectionBackground backgroundColorProps="#b20000">
       <div className="container mt-5">
         <SectionHeading
           eyebrow="Solo Para Valientes"

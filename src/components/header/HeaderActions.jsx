@@ -1,4 +1,4 @@
-const dropdownItems = ["Action", "Another action", "Something else here"];
+const dropdownItems = ["Action", "Another action"];
 
 export const HeaderActions = () => {
   return (
@@ -15,7 +15,7 @@ export const HeaderActions = () => {
 
         <li className="nav-item dropdown list-unstyled">
           <a
-            className="nav-link "
+            className="nav-link"
             href="#"
             role="button"
             data-bs-toggle="dropdown"
@@ -23,6 +23,7 @@ export const HeaderActions = () => {
           >
             Dropdown
           </a>
+
           <ul className="dropdown-menu">
             {dropdownItems.slice(0, 2).map((item) => (
               <li key={item}>
@@ -31,14 +32,6 @@ export const HeaderActions = () => {
                 </a>
               </li>
             ))}
-            <li>
-              <a className="dropdown-divider"></a>
-            </li>
-            <li>
-              <a className="dropdown-item" href="#">
-                {dropdownItems[2]}
-              </a>
-            </li>
           </ul>
         </li>
       </form>

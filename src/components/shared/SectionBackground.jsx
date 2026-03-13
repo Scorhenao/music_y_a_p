@@ -1,11 +1,19 @@
-const sectionBackgroundStyle = {
-  backgroundImage: `url("./portada-final.png")`,
+let sectionBackgroundStyle = {
   backgroundSize: "cover",
   backgroundPosition: "center",
   overflow: "hidden",
   color: "white",
 };
 
-export const SectionBackground = ({ children }) => {
-  return <div style={sectionBackgroundStyle}>{children}</div>;
+export const SectionBackground = ({ backgroundColorProps, children }) => {
+  return (
+    <div
+      style={{
+        ...sectionBackgroundStyle,
+        backgroundColor: backgroundColorProps,
+      }}
+    >
+      {children}
+    </div>
+  );
 };

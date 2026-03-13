@@ -27,7 +27,7 @@ const favoriteItems = [
 
 export const FavoritesSection = () => {
   return (
-    <SectionBackground>
+    <SectionBackground backgroundColorProps="#b20000">
       <div>
         <div className="container mt-5">
           <SectionHeading

@@ -2,7 +2,7 @@ const navItems = [
   { label: "Home", href: "#" },
   { label: "Favoritas", href: "#" },
   { label: "Catalogo", href: "#" },
-  { label: "Crea", ariaDisabled: "true" },
+  { label: "Crea", href: "#", ariaDisabled: "#" },
 ];
 
 export const HeaderNav = () => {

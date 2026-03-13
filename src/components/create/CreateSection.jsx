@@ -13,7 +13,7 @@ const createRows = [
 
 export const CreateSection = () => {
   return (
-    <SectionBackground>
+    <SectionBackground backgroundColorProps="#b20000">
       <div className="container mt-5">
         <SectionHeading
           eyebrow="Crea Un Nuevo Mundo Que Otros Puedan Ver"
@@ -46,8 +46,6 @@ export const CreateSection = () => {
           <br />
         </div>
       ))}
-
-      <h1> bsckahbchabv</h1>
 
       <br />
       <br />

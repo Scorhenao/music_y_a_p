@@ -22,7 +22,7 @@ const catalogItems = [
 
 export const CatalogSection = () => {
   return (
-    <SectionBackground>
+    <SectionBackground backgroundColorProps="#b20000">
       <div className="container mt-5">
         <SectionHeading
           eyebrow="Recuerda Que puedes Expander Tu Dominio"
